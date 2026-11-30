@@ -20,7 +20,7 @@ Updated: 2026-11-30 (t111u)
 | The Marriage of Figaro | Assistant Stage Manager | University Productions / SMTD Voice & Opera | 2025 | Nov 6–9, 2025 (SMTD / Power Center; Ella listed as ASM) |
 | RED | Assistant Stage Manager | SMTD, Newman Studio | 2025 | Oct 10–11, 2025 (SMTD Newman Studio, BFA directing thesis) · month dropped from display per Douglas voice · org changed to SMTD per t111u |
 | The Hunchback of Notre Dame | Assistant Stage Manager | MUSKET | 2025 | March 21–23, 2025 (MUSKET / Power Center; Ann Arbor Observer / U-M ticket office) |
-| Hänsel und Gretel | Assistant Stage Manager | University Productions / SMTD Voice & Opera | 2025 | Official SMTD dates Nov 14–17, 2024 (Ella listed as 2nd ASM); résumé year remains 2025 as previously listed · placed last |
+| Hänsel und Gretel | Assistant Stage Manager | University Productions / SMTD Voice & Opera | 2024 | Official SMTD dates Nov 14–17, 2024 (Ella listed as 2nd ASM); year set to 2024 per Douglas t112u · placed last |
 
 ## Display order (Douglas t111u, 2026-11-30)
 
