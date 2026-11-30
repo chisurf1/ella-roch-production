@@ -1,138 +1,74 @@
 %PDF-1.4
-%âãÏÓ
+%“Œ‹ž ReportLab Generated PDF document (opensource)
 1 0 obj
 <<
-/Producer (pypdf)
+/F1 2 0 R /F2 3 0 R
 >>
 endobj
 2 0 obj
 <<
-/Type /Pages
-/Count 1
-/Kids [ 4 0 R ]
+/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
 >>
 endobj
 3 0 obj
 <<
-/Type /Catalog
-/Pages 2 0 R
+/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
 >>
 endobj
 4 0 obj
 <<
-/Type /Page
-/Contents 5 0 R
-/MediaBox [ 0 0 612 792 ]
-/Resources <<
-/Font <<
-/F2 6 0 R
-/F1 7 0 R
-/F3 8 0 R
-/heit 9 0 R
-/hebo 10 0 R
-/helv 11 0 R
->>
->>
-/Rotate 0
-/Trans <<
->>
-/Annots [ ]
-/Parent 2 0 R
+/Contents 8 0 R /MediaBox [ 0 0 612 792 ] /Parent 7 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
 >>
 endobj
 5 0 obj
 <<
-/Length 7726
+/PageMode /UseNone /Pages 7 0 R /Type /Catalog
 >>
-stream
-q 1 0 0 1 42 720 cm .121569 .227451 .372549 rg BT 30 TL/F2 26 Tf 1 0 0 1 188.171 4 Tm (ELLA ROCH)Tj T* ET Q q 1 0 0 1 42 704 cm .333333 .333333 .333333 rg BT 16 TL/F1 12 Tf 1 0 0 1 117.714 4 Tm (Stage Manager  )Tj (|)Tj (  Musical Theatre & Live Performance)Tj T* ET Q q 1 0 0 1 42 690 cm 0 0 0 rg BT 14 TL/F1 10.5 Tf 1 0 0 1 80.8905 3.5 Tm (Ann Arbor, MI  )Tj <b7>Tj (  \(269\) 405-2321  )Tj <b7>Tj (  ella@ellaroch.com  )Tj <b7>Tj (  @ellaroch.production)Tj T* ET Q q 1 0 0 1 36 658 cm .121569 .227451 .372549 rg BT 14 TL/F2 11.5 Tf 1 0 0 1 0 2.5 Tm (PRODUCTION STAGE MANAGEMENT)Tj T* ET Q q 1 0 0 1 36 656 cm .121569 .227451 .372549 RG 1 J 1 j .75 w 0 0 m 540 0 l S Q q 1 0 0 1 36 619 cm 0 0 0 rg BT 13.5 TL/F2 10.5 Tf 1 0 0 1 0 3 Tm (Jesus Christ Superstar in Concert)Tj T* ET Q q 1 0 0 1 266.4 619 cm 0 0 0 rg BT 13.5 TL/F1 10.5 Tf 1 0 0 1 0 3 Tm (Dunes Arts Summer Theatre)Tj T* ET Q q 1 0 0 1 511.2 619 cm 0 0 0 rg BT 13.5 TL/F1 10.5 Tf 1 0 0 1 37.448 3 Tm (2026)Tj T* ET Q q 1 0 0 1 36 636.5 cm 0 0 0 rg BT 13.5 TL/F2 10.5 Tf 1 0 0 1 0 3 Tm (Crumbs from the Table of Joy)Tj T* ET Q q 1 0 0 1 266.4 636.5 cm 0 0 0 rg BT 13.5 TL/F1 10.5 Tf 1 0 0 1 0 3 Tm (SMTD, U. of Michigan)Tj T* ET Q q 1 0 0 1 511.2 636.5 cm 0 0 0 rg BT 13.5 TL/F1 10.5 Tf 1 0 0 1 37.448 3 Tm (2026)Tj T* ET Q q 1 0 0 1 36 601.5 cm 0 0 0 rg BT 13.5 TL/F2 10.5 Tf 1 0 0 1 0 3 Tm T* ET Q q 1 0 0 1 266.4 601.5 cm 0 0 0 rg BT 13.5 TL/F1 10.5 Tf 1 0 0 1 0 3 Tm T* ET Q q 1 0 0 1 511.2 601.5 cm 0 0 0 rg BT 13.5 TL/F1 10.5 Tf 1 0 0 1 37.448 3 Tm T* ET Q q 1 0 0 1 36 584 cm 0 0 0 rg BT 13.5 TL/F2 10.5 Tf 1 0 0 1 0 3 Tm T* ET Q q 1 0 0 1 266.4 584 cm 0 0 0 rg BT 13.5 TL/F1 10.5 Tf 1 0 0 1 0 3 Tm T* ET Q q 1 0 0 1 511.2 584 cm 0 0 0 rg BT 13.5 TL/F1 10.5 Tf 1 0 0 1 37.448 3 Tm T* ET Q q 1 0 0 1 42 577.5 cm .333333 .333333 .333333 rg BT 15.5 TL/F3 10.5 Tf 1 0 0 1 0 20.5 Tm T* T* ET Q q 1 0 0 1 36 549.5 cm .121569 .227451 .372549 rg BT 14 TL/F2 11.5 Tf 1 0 0 1 0 2.5 Tm (ASSISTANT STAGE MANAGEMENT)Tj T* ET Q q 1 0 0 1 36 547.5 cm .121569 .227451 .372549 RG 1 J 1 j .75 w 0 0 m 540 0 l S Q q 1 0 0 1 36 528 cm 0 0 0 rg BT 13.5 TL/F2 10.5 Tf 1 0 0 1 0 3 Tm (An American in Paris \(upcoming\))Tj T* ET Q q 1 0 0 1 266.4 528 cm 0 0 0 rg BT 13.5 TL/F1 10.5 Tf 1 0 0 1 0 3 Tm (University Productions / Power Center)Tj T* ET Q q 1 0 0 1 511.2 528 cm 0 0 0 rg BT 13.5 TL/F1 10.5 Tf 1 0 0 1 18.191 3 Tm (Apr 2027)Tj T* ET Q q 1 0 0 1 36 510.5 cm 0 0 0 rg BT 13.5 TL/F2 10.5 Tf 1 0 0 1 0 3 Tm T* ET Q q 1 0 0 1 266.4 510.5 cm 0 0 0 rg BT 13.5 TL/F1 10.5 Tf 1 0 0 1 0 3 Tm (MUSKET / Power Center)Tj T* ET Q q 1 0 0 1 511.2 510.5 cm 0 0 0 rg BT 13.5 TL/F1 10.5 Tf 1 0 0 1 15.86 3 Tm T* ET Q q 1 0 0 1 36 493 cm 0 0 0 rg BT 13.5 TL/F2 10.5 Tf 1 0 0 1 0 3 Tm (Avenue Q)Tj T* ET Q q 1 0 0 1 266.4 493 cm 0 0 0 rg BT 13.5 TL/F1 10.5 Tf 1 0 0 1 0 3 Tm (Dunes Arts Summer Theatre)Tj T* ET Q q 1 0 0 1 511.2 493 cm 0 0 0 rg BT 13.5 TL/F1 10.5 Tf 1 0 0 1 37.448 3 Tm (2026)Tj T* ET Q q 1 0 0 1 36 458 cm 0 0 0 rg BT 13.5 TL/F2 10.5 Tf 1 0 0 1 0 3 Tm (Marian: The Musical \(new work\))Tj T* ET Q q 1 0 0 1 266.4 458 cm 0 0 0 rg BT 13.5 TL/F1 10.5 Tf 1 0 0 1 0 3 Tm (New Works Festival, U. of Michigan)Tj T* ET Q q 1 0 0 1 511.2 458 cm 0 0 0 rg BT 13.5 TL/F1 10.5 Tf 1 0 0 1 37.448 3 Tm (2026)Tj T* ET Q q 1 0 0 1 36 475.5 cm 0 0 0 rg BT 13.5 TL/F2 10.5 Tf 1 0 0 1 0 3 Tm (Julia De Burgos: Child of Water)Tj T* ET Q q 1 0 0 1 266.4 475.5 cm 0 0 0 rg BT 13.5 TL/F1 10.5 Tf 1 0 0 1 0 3 Tm (Basement Arts, U. of Michigan)Tj T* ET Q q 1 0 0 1 511.2 475.5 cm 0 0 0 rg BT 13.5 TL/F1 10.5 Tf 1 0 0 1 37.448 3 Tm (2026)Tj T* ET Q q 1 0 0 1 36 405.5 cm 0 0 0 rg BT 13.5 TL/F2 10.5 Tf 1 0 0 1 0 3 Tm (She Loves Me)Tj T* ET Q q 1 0 0 1 266.4 405.5 cm 0 0 0 rg BT 13.5 TL/F1 10.5 Tf 1 0 0 1 0 3 Tm (Dunes Arts Summer Theatre)Tj T* ET Q q 1 0 0 1 511.2 405.5 cm 0 0 0 rg BT 13.5 TL/F1 10.5 Tf 1 0 0 1 37.448 3 Tm (2025)Tj T* ET Q q 1 0 0 1 36 388 cm 0 0 0 rg BT 13.5 TL/F2 10.5 Tf 1 0 0 1 0 3 Tm (Outside Mullingar)Tj T* ET Q q 1 0 0 1 266.4 388 cm 0 0 0 rg BT 13.5 TL/F1 10.5 Tf 1 0 0 1 0 3 Tm (Dunes Arts Summer Theatre)Tj T* ET Q q 1 0 0 1 511.2 388 cm 0 0 0 rg BT 13.5 TL/F1 10.5 Tf 1 0 0 1 37.448 3 Tm (2025)Tj T* ET Q q 1 0 0 1 36 370.5 cm 0 0 0 rg BT 13.5 TL/F2 10.5 Tf 1 0 0 1 0 3 Tm (The Hunchback of Notre Dame)Tj T* ET Q q 1 0 0 1 266.4 370.5 cm 0 0 0 rg BT 13.5 TL/F1 10.5 Tf 1 0 0 1 0 3 Tm (MUSKET, U. of Michigan)Tj T* ET Q q 1 0 0 1 511.2 370.5 cm 0 0 0 rg BT 13.5 TL/F1 10.5 Tf 1 0 0 1 37.448 3 Tm (2025)Tj T* ET Q q 1 0 0 1 36 440.5 cm 0 0 0 rg BT 13.5 TL/F2 10.5 Tf 1 0 0 1 0 3 Tm (The Marriage of Figaro \(opera\))Tj T* ET Q q 1 0 0 1 266.4 440.5 cm 0 0 0 rg BT 13.5 TL/F1 10.5 Tf 1 0 0 1 0 3 Tm (University Productions)Tj T* ET Q q 1 0 0 1 511.2 440.5 cm 0 0 0 rg BT 13.5 TL/F1 10.5 Tf 1 0 0 1 37.448 3 Tm (2025)Tj T* ET Q q 1 0 0 1 36 353 cm 0 0 0 rg BT 13.5 TL/F2 10.5 Tf 1 0 0 1 0 3 Tm <48e46e73656c20756e642047726574656c20286f7065726129>Tj T* ET Q q 1 0 0 1 266.4 353 cm 0 0 0 rg BT 13.5 TL/F1 10.5 Tf 1 0 0 1 0 3 Tm (University Productions)Tj T* ET Q q 1 0 0 1 511.2 353 cm 0 0 0 rg BT 13.5 TL/F1 10.5 Tf 1 0 0 1 37.448 3 Tm (2024)Tj T* ET Q q 1 0 0 1 36 423 cm 0 0 0 rg BT 13.5 TL/F2 10.5 Tf 1 0 0 1 0 3 Tm (RED)Tj T* ET Q q 1 0 0 1 266.4 423 cm 0 0 0 rg BT 13.5 TL/F1 10.5 Tf 1 0 0 1 0 3 Tm (SMTD)Tj T* ET Q q 1 0 0 1 511.2 423 cm 0 0 0 rg BT 13.5 TL/F1 10.5 Tf 1 0 0 1 37.448 3 Tm (2025)Tj T* ET Q q 1 0 0 1 36 323 cm .121569 .227451 .372549 rg BT 14 TL/F2 11.5 Tf 1 0 0 1 0 2.5 Tm (SKILLS)Tj T* ET Q q 1 0 0 1 36 321 cm .121569 .227451 .372549 RG 1 J 1 j .75 w 0 0 m 540 0 l S Q q 1 0 0 1 42 301.5 cm 0 0 0 rg BT 15.5 TL/F2 10.5 Tf 1 0 0 1 0 5 Tm (Performance calling:)Tj/F1 10.5 Tf ( cast, lighting, and sound cues during live performance)Tj T* ET Q q 1 0 0 1 42 286 cm 0 0 0 rg BT 15.5 TL/F2 10.5 Tf 1 0 0 1 0 5 Tm (Stage management:)Tj/F1 10.5 Tf ( rehearsal and performance paperwork)Tj T* ET Q q 1 0 0 1 42 270.5 cm 0 0 0 rg BT 15.5 TL/F2 10.5 Tf 1 0 0 1 0 5 Tm (Software:)Tj/F1 10.5 Tf ( QLab, Google Workspace, Dropbox)Tj T* ET Q q 1 0 0 1 42 255 cm 0 0 0 rg BT 15.5 TL/F2 10.5 Tf 1 0 0 1 0 5 Tm (Music:)Tj/F1 10.5 Tf ( reads music; clarinet and recreational guitar)Tj T* ET Q q 1 0 0 1 42 239.5 cm 0 0 0 rg BT 15.5 TL/F2 10.5 Tf 1 0 0 1 0 5 Tm (Languages:)Tj/F1 10.5 Tf ( fluent in English and Spanish)Tj T* ET Q q 1 0 0 1 36 211.5 cm .121569 .227451 .372549 rg BT 14 TL/F2 11.5 Tf 1 0 0 1 0 2.5 Tm (EDUCATION)Tj T* ET Q q 1 0 0 1 36 209.5 cm .121569 .227451 .372549 RG 1 J 1 j .75 w 0 0 m 540 0 l S Q q 1 0 0 1 42 190 cm 0 0 0 rg BT 15.5 TL/F2 10.5 Tf 1 0 0 1 0 5 Tm (University of Michigan)Tj/F1 10.5 Tf <209720422e412e204f7267616e697a6174696f6e616c20537475646965732c206578706563746564204d61792032303237>Tj T* ET Q q 1 0 0 1 42 174.5 cm 0 0 0 rg BT 15.5 TL/F1 10.5 Tf 1 0 0 1 0 5 Tm (Minors: Theatre Design & Production \(Stage Management\); Spanish)Tj T* ET Q q 0 0 0 rg 0 0 0 RG BT/hebo 10.5 Tf 1 0 0 1 36 601.5 Tm[(Animal Farm)]TJ ET Q q 0 0 0 rg 0 0 0 RG BT/helv 10.5 Tf 1 0 0 1 266.4 601.5 Tm[(University of Michigan)]TJ ET Q q 0 0 0 rg 0 0 0 RG BT/helv 10.5 Tf 1 0 0 1 548.6 601.5 Tm[(2026)]TJ ET Q q 0 0 0 rg 0 0 0 RG BT/hebo 10.5 Tf 1 0 0 1 36 584 Tm[(Star-Crossed \(staged reading\))]TJ ET Q q 0 0 0 rg 0 0 0 RG BT/helv 10.5 Tf 1 0 0 1 266.4 584 Tm[(University of Michigan)]TJ ET Q q 0 0 0 rg 0 0 0 RG BT/helv 10.5 Tf 1 0 0 1 548.6 584 Tm[(2026)]TJ ET Q q 1 1 1 rg 1 1 1 RG 35 509.2765 81.9365 16.458497 re B Q q 1 1 1 rg 1 1 1 RG 526.06 509.3605 46.940004 16.427002 re B Q q 0 0 0 rg 0 0 0 RG BT/hebo 10.5 Tf 1 0 0 1 36 513.5 Tm[(West Side Story)]TJ ET Q q Q q 1 1 1 rg 136.6365 456 60.363496 17.5 re f Q
-
-q
-550.5 510 24.5 15 re
-h
-1 1 1 RG 1 1 1 rg B
-Q
-
-q
-BT
-1 0 0 1 548.648 513.5 Tm
-/helv 10.5 Tf 0 0 0 RG 0 0 0 rg [<32303236>]TJ
-ET
-Q
-
-endstream
 endobj
 6 0 obj
 <<
-/Type /Font
-/Subtype /Type1
-/BaseFont /Helvetica-Bold
-/Encoding /WinAnsiEncoding
-/Name /F2
+/Author (Ella Roch) /CreationDate (D:20261130152056-05'00') /Creator (anonymous) /Keywords () /ModDate (D:20261130152056-05'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (unspecified) /Title (Ella Roch \204 Stage Manager) /Trapped /False
 >>
 endobj
 7 0 obj
 <<
-/Type /Font
-/Subtype /Type1
-/BaseFont /Helvetica
-/Encoding /WinAnsiEncoding
-/Name /F1
+/Count 1 /Kids [ 4 0 R ] /Type /Pages
 >>
 endobj
 8 0 obj
 <<
-/Type /Font
-/Subtype /Type1
-/BaseFont /Helvetica-Oblique
-/Encoding /WinAnsiEncoding
-/Name /F3
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 1724
 >>
-endobj
-9 0 obj
-<<
-/Type /Font
-/Subtype /Type1
-/BaseFont /Helvetica-Oblique
-/Encoding /WinAnsiEncoding
->>
-endobj
-10 0 obj
-<<
-/Type /Font
-/Subtype /Type1
-/BaseFont /Helvetica-Bold
-/Encoding /WinAnsiEncoding
->>
-endobj
-11 0 obj
-<<
-/Type /Font
-/Subtype /Type1
-/BaseFont /Helvetica
-/Encoding /WinAnsiEncoding
->>
+stream
+Gatm<>uTK=&:N_Clr0h;TrKDge!D#:5bSK\Co/ku#Y-.XrK34YBKPt/hj"kq%^\TB$ptZJq!9'hmb*jR)#-b)f-ge^$/snn"j.s8!,<)R_?l1="%!m5*?PPsY%:NSVTWf!#<>#I*auj3ip2@nRs<fd.D/+$"rR#hlT5Td$o(\*5FtOQE-!o7HjJ\T#lgm*R+2^0J$5uI@j^^qf,S6]0<J("-*Bli\;!_Jb"be&\UZ-Tn4`u^#;@`0*:X0KL#@Y!n.$f8UO[,'+**e?/.sP$N!d,W!$d56f;mrHFMYGC`@Sn/a7G,5m)k/NQGGiCkOJnUk5]_MEUi]bF8WX;YRLC21E!=0(J2LDeLr\=(*q&OqF:)<;Wb;@.cNR+YMQ<7_UW.4jZH#SIHeE/J7BP:G?8Zhhcu.YLZ/'Z,m<2bC^ee/-,**oQf/EtDpAgu!^.Q#\A5lJ#?cb!TkR'6G3dH\"OEC%]tV]/M)iLY0CVf(l+MZRM5sW-"GH\:&Wf5m7K0@LlE3E`Ne==g2@rR"d1P.HNB)un76Kbd2K8UG;CBu"g",3-@*W,cC.Gji6ei%86E!euE$8^k5Ys(e<!AU"B/%OaHY(Tqn]&SIb_3j'/JMAZ;_4J^\\(CXK?s^3gVYdjlOo(R/D=#Te'@U>GdeP+]i9"AlO>"S"8'E*HY(ea,sMfLY*><I1+98.1Q[47ibX'ffU[%mU)W.Tq.GBXOW,6tKWP:q"Qu^=QXPAI@l$^coO+LRoi5),YmpW/3Z2@V21]Tidq*aJYnSp-jV$*icZh<:>4K2\ke2S/E1K4%4Usn]#l0hViMuag^[:Vj!f#(X1M8;#DVEf'T`lj9#mcDnFr/jjk4CS,1(JM<=XRq\q&[],Ei>QboU7q#X;(0340oAq=$^[7qI!o4iiMh=U.f#+,690gSEK/S)bQXEZo!0j0:)MfPZp%@\.U5[Yi>W$p=[IMK0!&J]hU:5=.UGu!7\noGI@tIV0IT1\br/Z'^HrljN1UD2ctJ>2CM=p/%CHcQUlI09gtuDNQb8)EZ?.q*cfdhnn5X^NH5I-8_\TT2Gje)$LD@elHH7od:;&a%%;\6_geb2\k`)%K/Ugn;)P5F4-^Rh<s`VOoYD+IHejmgb!P@d0eJRlq^1d73\A_(1`M67=>FC8PB?VK0!f52c_DSnr[r9*nJq(@O2/3n=$?/7C=<CNK<J^bqpadje$:_T&h(((S4QT9a8Mj31!iL*R`CPleb^?0*1OJ2?Lc57A.j!U>+&ma2R"*'f,'ui<f7!b9_<SCRr8cr!*c$I\Dn(HTVr'\Ac#]a#cNV*8E0H>5hmUB(j_J5"Gf[O``Xb\CV9Zq@(F0@bDtq.bV_<U-Z!X6Fj-U.N_[f7gq0#8e&K?Y(lF)J\Fn@9>/%n;j4+f$r-_]bhC?8sNVoJpi_jl<hfjoC9m6sU^/"J%&Y.tY4;"XYAB?'9"='<fn+3/u\k[[+XH)nP3NA"hSjA`4m5A"Qm8]6_aA3?n33HheW7G=5#]K!Sa+2CW\CbO6SLD!aZ_a;`CgLQPWD;,Vpr%=E:)acdP#BW@\4IZQo-@@pMFOi2)1M!ZL%P3(b4'Xt3umIJ]?W0"9h*@Ok./4k.RXuAG'6**fPST5P]Z&)J\rLkK+g!_E$Z)Sr`s/0:mA:gi%@Fq>`,Hk1Rs8N4l6k?C)Rsu\^dU)dl>OI3o6ATO+`DR)8'am-Z">#P@uOFGDDgiO9fgp59@h,oD~>endstream
 endobj
 xref
-0 12
+0 9
 0000000000 65535 f 
-0000000015 00000 n 
-0000000054 00000 n 
-0000000113 00000 n 
-0000000162 00000 n 
-0000000383 00000 n 
-0000008161 00000 n 
-0000008273 00000 n 
-0000008380 00000 n 
-0000008495 00000 n 
-0000008600 00000 n 
-0000008703 00000 n 
+0000000061 00000 n 
+0000000102 00000 n 
+0000000209 00000 n 
+0000000321 00000 n 
+0000000514 00000 n 
+0000000582 00000 n 
+0000000863 00000 n 
+0000000922 00000 n 
 trailer
 <<
-/Size 12
-/Root 3 0 R
-/Info 1 0 R
+/ID 
+[<3dfadf216daa872b5510d2b7d631d17e><3dfadf216daa872b5510d2b7d631d17e>]
+% ReportLab generated PDF document -- digest (opensource)
+
+/Info 6 0 R
+/Root 5 0 R
+/Size 9
 >>
 startxref
-8801
+2737
 %%EOF
