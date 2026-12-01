@@ -690,11 +690,15 @@
       background: radial-gradient(ellipse at center, transparent 40%, rgba(10, 9, 8, 0.32) 100%);
       box-shadow: inset 0 0 36px rgba(0, 0, 0, 0.25);
     }
-    .backstage-frame img {
+    .backstage-frame img,
+    .backstage-frame video {
       width: 100%;
       height: 100%;
       object-fit: cover;
       object-position: center;
+      display: block;
+    }
+    .backstage-frame img {
       transition: transform 0.45s var(--ease);
     }
     .backstage-card:hover .backstage-frame img {
@@ -1264,6 +1268,25 @@
           Moments from the booth, the rail, and the deck — calling, crew, and company work in progress.
         </p>
         <ul class="backstage-grid">
+
+          <li>
+            <figure class="backstage-card">
+              <div class="backstage-frame">
+                <video
+                  controls
+                  playsinline
+                  preload="metadata"
+                  poster="images/crumbs-calling-poster.jpg"
+                  src="images/crumbs-calling.mp4"
+                  width="720"
+                  height="1280"
+                  aria-label="Ella Roch calling cues for Crumbs from the Table of Joy, SMTD, 2026"
+                  style="object-position: 50% 30%;"
+                ></video>
+              </div>
+              <figcaption>Calling Crumbs from the Table of Joy, SMTD, 2026</figcaption>
+            </figure>
+          </li>
 
           <li>
             <figure class="backstage-card">
