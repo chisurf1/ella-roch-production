@@ -892,6 +892,28 @@
       color: var(--muted);
       line-height: 1.5;
     }
+
+    .skill-points {
+      list-style: none;
+      padding: 0;
+      margin: 0.35rem 0 0;
+      display: grid;
+      gap: 0.4rem;
+    }
+    .skill-points li {
+      font-size: 0.92rem;
+      color: var(--muted);
+      line-height: 1.45;
+      padding-left: 1rem;
+      position: relative;
+    }
+    .skill-points li::before {
+      content: "•";
+      position: absolute;
+      left: 0;
+      color: var(--amber-soft);
+    }
+
     .skill-chip--wide {
       grid-column: 1 / -1;
     }
@@ -1483,7 +1505,15 @@
         </div>
         <h2 class="section-title" id="skills-title">Skills</h2>
         <ul class="skills-grid" style="list-style:none;">
-          <li class="skill-chip">
+                    <li class="skill-chip skill-chip--wide">
+            <h3>Organizational Studies</h3>
+            <ul class="skill-points">
+              <li>Coordinate people, schedules, and details to keep complex projects on track.</li>
+              <li>Communicate clearly across teams and help everyone stay aligned.</li>
+              <li>Read group dynamics, solve problems, and adapt when plans change.</li>
+            </ul>
+          </li>
+<li class="skill-chip">
             <h3>Software</h3>
             <p>QLab, Google Suite</p>
           </li>
